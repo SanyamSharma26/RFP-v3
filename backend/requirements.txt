@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pydantic-settings
+filelock
+pdfplumber
+python-docx
+langchain
+langchain-google-genai
+langgraph
+chromadb
+reportlab
+langchain_text_splitters
